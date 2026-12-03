@@ -1,86 +1,99 @@
 {
   "schemaVersion": "1.2.0",
-  "generatedAt": "2026-12-02T13:49:28.980Z",
+  "generatedAt": "2026-12-03T18:04:42.562Z",
   "timeZone": "Asia/Taipei",
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "source": {
     "lunarJavascript": "1.7.7",
     "openccJs": "1.3.2",
     "conversion": "OpenCC cn -> tw"
   },
   "calendarCard": {
-    "title": "農曆十月廿四",
+    "title": "農曆十月廿六",
     "lunarDate": {
       "month": "十月",
-      "day": "廿四",
-      "text": "十月廿四"
+      "day": "廿六",
+      "text": "十月廿六"
     },
     "sideColumn": {
       "year": "丙午馬年",
       "month": "己亥月",
-      "day": "庚戌日",
-      "weekday": "星期三"
+      "day": "壬子日",
+      "weekday": "星期五"
     },
     "fiveElements": {
       "label": "五行",
-      "value": "釵釧金"
+      "value": "桑柘木"
     },
     "clashAndSha": {
       "label": "沖煞",
-      "text": "沖(甲辰)龍 煞北",
-      "clash": "(甲辰)龍",
-      "sha": "北"
+      "text": "沖(丙午)馬 煞南",
+      "clash": "(丙午)馬",
+      "sha": "南"
     },
     "pengZu": {
       "label": "彭祖",
-      "heavenlyStem": "庚不經絡織機虛張",
-      "earthlyBranch": "戌不吃犬作怪上床",
+      "heavenlyStem": "壬不泱水更難提防",
+      "earthlyBranch": "子不問卜自惹禍殃",
       "lines": [
-        "庚不經絡織機虛張",
-        "戌不吃犬作怪上床"
+        "壬不泱水更難提防",
+        "子不問卜自惹禍殃"
       ]
     },
     "directionGods": [
       {
         "label": "喜神",
-        "palace": "乾",
-        "direction": "西北"
+        "palace": "離",
+        "direction": "正南"
       },
       {
         "label": "福神",
-        "palace": "坤",
-        "direction": "西南"
+        "palace": "巽",
+        "direction": "東南"
       },
       {
         "label": "財神",
-        "palace": "震",
-        "direction": "正東"
+        "palace": "離",
+        "direction": "正南"
       }
     ],
     "activities": {
       "auspicious": {
         "label": "宜",
         "items": [
-          "祭祀",
+          "嫁娶",
+          "造車器",
+          "出行",
+          "會親友",
+          "移徙",
+          "入宅",
+          "修造",
+          "動土",
+          "雕刻",
+          "開光",
+          "安香",
+          "出火",
           "理髮",
-          "置產",
-          "塞穴",
-          "除服",
-          "成服",
-          "移柩",
-          "入殮",
-          "破土",
-          "安葬"
+          "蓋屋",
+          "合脊",
+          "起基",
+          "歸岫",
+          "安門",
+          "拆卸",
+          "掃舍",
+          "栽種",
+          "造畜稠"
         ]
       },
       "inauspicious": {
         "label": "忌",
         "items": [
-          "嫁娶",
-          "入宅",
+          "開市",
+          "納採",
+          "造廟",
           "安床",
-          "掘井",
-          "開光"
+          "開渠",
+          "安葬"
         ]
       }
     },
@@ -88,20 +101,25 @@
       "auspicious": {
         "label": "吉神",
         "items": [
-          "天德合",
-          "月空",
           "天恩",
-          "益後",
-          "金匱"
+          "官日",
+          "天馬",
+          "吉期",
+          "要安",
+          "鳴吠對"
         ]
       },
       "inauspicious": {
         "label": "凶神",
         "items": [
-          "月煞",
-          "月虛",
-          "血支",
-          "五虛"
+          "大時",
+          "大敗",
+          "咸池",
+          "四忌",
+          "六蛇",
+          "復日",
+          "白虎",
+          "歲薄"
         ]
       }
     }
@@ -109,26 +127,26 @@
   "gregorian": {
     "year": 2026,
     "month": 12,
-    "day": 2,
-    "isoDate": "2026-12-02",
-    "weekdayIndex": 3,
-    "weekday": "三",
+    "day": 4,
+    "isoDate": "2026-12-04",
+    "weekdayIndex": 5,
+    "weekday": "五",
     "constellation": "射手",
     "festivals": [],
     "otherFestivals": [
-      "全國交通安全日"
+      "全國法制宣傳日"
     ]
   },
   "lunar": {
     "year": 2026,
     "month": 10,
-    "day": 24,
+    "day": 26,
     "isLeapMonth": false,
     "yearText": "二〇二六",
     "monthText": "十",
-    "dayText": "廿四",
-    "dateText": "二〇二六年十月廿四",
-    "fullText": "二〇二六年十月廿四 丙午(馬)年 己亥(豬)月 庚戌(狗)日 子(鼠)時 納音[天河水 平地木 釵釧金 澗下水] 星期三 西方白虎 星宿[參水猿](吉) 彭祖百忌[庚不經絡織機虛張 戌不吃犬作怪上床] 喜神方位[乾](西北) 陽貴神方位[離](正南) 陰貴神方位[艮](東北) 福神方位[坤](西南) 財神方位[震](正東) 衝[(甲辰)龍] 煞[北]",
+    "dayText": "廿六",
+    "dateText": "二〇二六年十月廿六",
+    "fullText": "二〇二六年十月廿六 丙午(馬)年 己亥(豬)月 壬子(鼠)日 子(鼠)時 納音[天河水 平地木 桑柘木 壁上土] 星期五 南方朱雀 星宿[鬼金羊](兇) 彭祖百忌[壬不泱水更難提防 子不問卜自惹禍殃] 喜神方位[離](正南) 陽貴神方位[震](正東) 陰貴神方位[巽](東南) 福神方位[巽](東南) 財神方位[離](正南) 衝[(丙午)馬] 煞[南]",
     "festivals": [],
     "otherFestivals": []
   },
@@ -239,278 +257,200 @@
     "yearExact": "丙午",
     "month": "己亥",
     "monthExact": "己亥",
-    "day": "庚戌",
-    "dayExact": "庚戌"
+    "day": "壬子",
+    "dayExact": "壬子"
   },
   "zodiac": {
     "year": "馬",
     "month": "豬",
-    "day": "狗"
+    "day": "鼠"
   },
   "naYin": {
     "year": "天河水",
     "month": "平地木",
-    "day": "釵釧金"
+    "day": "桑柘木"
   },
   "almanac": {
     "auspicious": [
-      "祭祀",
+      "嫁娶",
+      "造車器",
+      "出行",
+      "會親友",
+      "移徙",
+      "入宅",
+      "修造",
+      "動土",
+      "雕刻",
+      "開光",
+      "安香",
+      "出火",
       "理髮",
-      "置產",
-      "塞穴",
-      "除服",
-      "成服",
-      "移柩",
-      "入殮",
-      "破土",
-      "安葬"
+      "蓋屋",
+      "合脊",
+      "起基",
+      "歸岫",
+      "安門",
+      "拆卸",
+      "掃舍",
+      "栽種",
+      "造畜稠"
     ],
     "inauspicious": [
-      "嫁娶",
-      "入宅",
+      "開市",
+      "納采",
+      "造廟",
       "安床",
-      "掘井",
-      "開光"
+      "開渠",
+      "安葬"
     ],
     "auspiciousDeities": [
-      "天德合",
-      "月空",
       "天恩",
-      "益後",
-      "金匱"
+      "官日",
+      "天馬",
+      "吉期",
+      "要安",
+      "鳴吠對"
     ],
     "inauspiciousDeities": [
-      "月煞",
-      "月虛",
-      "血支",
-      "五虛"
+      "大時",
+      "大敗",
+      "咸池",
+      "四忌",
+      "六蛇",
+      "復日",
+      "白虎",
+      "歲薄"
     ],
-    "clash": "辰",
-    "clashHeavenlyStem": "甲",
-    "clashEarthlyBranch": "辰",
-    "clashHiddenHeavenlyStem": "乙",
-    "clashZodiac": "龍",
-    "clashDescription": "(甲辰)龍",
-    "sha": "北",
+    "clash": "午",
+    "clashHeavenlyStem": "丙",
+    "clashEarthlyBranch": "午",
+    "clashHiddenHeavenlyStem": "丁",
+    "clashZodiac": "馬",
+    "clashDescription": "(丙午)馬",
+    "sha": "南",
     "threeFu": null,
     "jianChuTwelveOfficer": {
       "label": "建除十二神",
-      "name": "閉"
+      "name": "除"
     },
     "pengZu": {
-      "heavenlyStem": "庚不經絡織機虛張",
-      "earthlyBranch": "戌不吃犬作怪上床"
+      "heavenlyStem": "壬不泱水更難提防",
+      "earthlyBranch": "子不問卜自惹禍殃"
     },
     "deity": {
-      "name": "金匱",
-      "type": "黃道",
-      "luck": "吉"
+      "name": "白虎",
+      "type": "黑道",
+      "luck": "兇"
     }
   },
   "directions": {
     "joy": {
       "label": "喜神",
-      "palace": "乾",
-      "direction": "西北"
+      "palace": "離",
+      "direction": "正南"
     },
     "fortune": {
       "label": "福神",
-      "palace": "坤",
-      "direction": "西南"
+      "palace": "巽",
+      "direction": "東南"
     },
     "wealth": {
       "label": "財神",
-      "palace": "震",
-      "direction": "正東"
+      "palace": "離",
+      "direction": "正南"
     },
     "yangNoble": {
       "label": "陽貴神",
-      "palace": "離",
-      "direction": "正南"
+      "palace": "震",
+      "direction": "正東"
     },
     "yinNoble": {
       "label": "陰貴神",
-      "palace": "艮",
-      "direction": "東北"
+      "palace": "巽",
+      "direction": "東南"
     },
     "taiSui": {
       "label": "太歲",
-      "palace": "離",
-      "direction": "正南"
+      "palace": "坎",
+      "direction": "正北"
     },
     "fetalGod": {
       "label": "胎神",
-      "position": "碓磨棲 外東北"
+      "position": "倉庫碓 外東北"
     }
   },
   "stars": {
     "nineStar": {
-      "number": "五",
-      "color": "黃",
-      "element": "土",
+      "number": "三",
+      "color": "碧",
+      "element": "木",
       "name": null,
-      "taiYiName": "天符",
+      "taiYiName": "軒轅",
       "luck": null,
       "song": null,
-      "fullText": "五黃土 中(中宮) 玉衡 玄空[廉貞 兇] 奇門[天禽 大吉 陽] 太乙[天符 凶神]"
+      "fullText": "三碧木 震(正東) 天璣 玄空[祿存 兇] 奇門[天衝 小吉 傷門 陽] 太乙[軒轅 安神]"
     },
     "mansion": {
-      "name": "參",
-      "luck": "吉",
-      "song": "參星造作旺人家，文星照耀大光華，只因造作田財旺，埋葬招疾哭黃沙，開門放水加官職，房房子孫見田加，婚姻許遁遭刑剋，男女朝開幕落花。",
-      "animal": "猿",
-      "palace": "西",
-      "beast": "白虎",
-      "zheng": "水"
+      "name": "鬼",
+      "luck": "兇",
+      "song": "鬼星起造卒人亡，堂前不見主人郎，埋葬此日官祿至，兒孫代代近君王，開門放水須傷死，嫁娶夫妻不久長，修土築牆傷產女，手扶雙女淚汪汪。",
+      "animal": "羊",
+      "palace": "南",
+      "beast": "朱雀",
+      "zheng": "金"
     }
   },
   "season": {
-    "phase": "有明",
+    "phase": "蛾眉殘",
     "hou": "小雪 三候",
     "wuHou": "閉塞而成冬"
   },
   "times": [
     {
-      "label": "丙子",
+      "label": "庚子",
       "fullText": null,
-      "ganZhi": "丙子",
-      "heavenlyStem": "丙",
+      "ganZhi": "庚子",
+      "heavenlyStem": "庚",
       "earthlyBranch": "子",
       "zodiac": "鼠",
-      "naYin": "澗下水",
+      "naYin": "壁上土",
       "clash": "午",
-      "clashDescription": "(庚午)馬",
+      "clashDescription": "(甲午)馬",
       "sha": "南",
       "auspicious": [
-        "訂婚",
+        "求嗣",
         "嫁娶",
-        "安床",
         "移徙",
-        "入宅",
-        "修造",
-        "安葬",
-        "見貴",
-        "求財"
-      ],
-      "inauspicious": [
-        "祭祀",
-        "祈福",
-        "齋醮",
-        "開光",
-        "赴任",
-        "出行"
-      ],
-      "deity": {
-        "name": "天牢",
-        "type": "黑道",
-        "luck": "兇"
-      }
-    },
-    {
-      "label": "丁丑",
-      "fullText": null,
-      "ganZhi": "丁丑",
-      "heavenlyStem": "丁",
-      "earthlyBranch": "醜",
-      "zodiac": "牛",
-      "naYin": "澗下水",
-      "clash": "未",
-      "clashDescription": "(辛未)羊",
-      "sha": "東",
-      "auspicious": [
-        "修造",
-        "蓋屋",
-        "移徙",
-        "作灶",
-        "安床",
         "入宅",
         "開市",
-        "酬神",
-        "求財",
-        "見貴",
-        "訂婚",
-        "嫁娶"
-      ],
-      "inauspicious": [
-        "祭祀",
+        "交易",
+        "安葬",
         "祈福",
-        "齋醮",
-        "開光",
-        "赴任",
-        "出行"
-      ],
-      "deity": {
-        "name": "玄武",
-        "type": "黑道",
-        "luck": "兇"
-      }
-    },
-    {
-      "label": "戊寅",
-      "fullText": null,
-      "ganZhi": "戊寅",
-      "heavenlyStem": "戊",
-      "earthlyBranch": "寅",
-      "zodiac": "虎",
-      "naYin": "城頭土",
-      "clash": "申",
-      "clashDescription": "(壬申)猴",
-      "sha": "北",
-      "auspicious": [
-        "無"
+        "訂婚"
       ],
       "inauspicious": [
-        "諸事不宜"
+        "造船",
+        "乘船",
+        "修造",
+        "動土"
       ],
       "deity": {
-        "name": "司命",
+        "name": "金匱",
         "type": "黃道",
         "luck": "吉"
       }
     },
     {
-      "label": "己卯",
+      "label": "辛丑",
       "fullText": null,
-      "ganZhi": "己卯",
-      "heavenlyStem": "己",
-      "earthlyBranch": "卯",
-      "zodiac": "兔",
-      "naYin": "城頭土",
-      "clash": "酉",
-      "clashDescription": "(癸酉)雞",
-      "sha": "西",
-      "auspicious": [
-        "入宅",
-        "修造",
-        "安葬",
-        "祈福",
-        "求嗣",
-        "訂婚",
-        "嫁娶",
-        "赴任",
-        "出行",
-        "求財"
-      ],
-      "inauspicious": [
-        "無"
-      ],
-      "deity": {
-        "name": "勾陳",
-        "type": "黑道",
-        "luck": "兇"
-      }
-    },
-    {
-      "label": "庚辰",
-      "fullText": null,
-      "ganZhi": "庚辰",
-      "heavenlyStem": "庚",
-      "earthlyBranch": "辰",
-      "zodiac": "龍",
-      "naYin": "白蠟金",
-      "clash": "戌",
-      "clashDescription": "(甲戌)狗",
-      "sha": "南",
+      "ganZhi": "辛丑",
+      "heavenlyStem": "辛",
+      "earthlyBranch": "醜",
+      "zodiac": "牛",
+      "naYin": "壁上土",
+      "clash": "未",
+      "clashDescription": "(乙未)羊",
+      "sha": "東",
       "auspicious": [
         "祈福",
         "求嗣",
@@ -520,95 +460,59 @@
         "求財",
         "開市",
         "交易",
-        "安床"
+        "安床",
+        "祭祀"
       ],
       "inauspicious": [
-        "上樑",
-        "蓋屋",
-        "入殮"
+        "無"
       ],
       "deity": {
-        "name": "青龍",
+        "name": "天德",
         "type": "黃道",
         "luck": "吉"
       }
     },
     {
-      "label": "辛巳",
+      "label": "壬寅",
       "fullText": null,
-      "ganZhi": "辛巳",
-      "heavenlyStem": "辛",
-      "earthlyBranch": "巳",
-      "zodiac": "蛇",
-      "naYin": "白蠟金",
-      "clash": "亥",
-      "clashDescription": "(乙亥)豬",
-      "sha": "東",
-      "auspicious": [
-        "祈福",
-        "齋醮",
-        "訂婚",
-        "嫁娶",
-        "移徙",
-        "開市"
-      ],
-      "inauspicious": [
-        "赴任",
-        "出行",
-        "開光",
-        "修造",
-        "安葬"
-      ],
-      "deity": {
-        "name": "明堂",
-        "type": "黃道",
-        "luck": "吉"
-      }
-    },
-    {
-      "label": "壬午",
-      "fullText": null,
-      "ganZhi": "壬午",
+      "ganZhi": "壬寅",
       "heavenlyStem": "壬",
-      "earthlyBranch": "午",
-      "zodiac": "馬",
-      "naYin": "楊柳木",
-      "clash": "子",
-      "clashDescription": "(丙子)鼠",
+      "earthlyBranch": "寅",
+      "zodiac": "虎",
+      "naYin": "金箔金",
+      "clash": "申",
+      "clashDescription": "(丙申)猴",
       "sha": "北",
       "auspicious": [
-        "修造",
-        "安葬",
-        "嫁娶",
-        "移徙",
-        "入宅",
-        "開市",
-        "交易"
+        "無"
       ],
       "inauspicious": [
+        "祭祀",
         "祈福",
-        "求嗣"
+        "齋醮",
+        "開光",
+        "赴任",
+        "出行"
       ],
       "deity": {
-        "name": "天刑",
+        "name": "白虎",
         "type": "黑道",
         "luck": "兇"
       }
     },
     {
-      "label": "癸未",
+      "label": "癸卯",
       "fullText": null,
-      "ganZhi": "癸未",
+      "ganZhi": "癸卯",
       "heavenlyStem": "癸",
-      "earthlyBranch": "未",
-      "zodiac": "羊",
-      "naYin": "楊柳木",
-      "clash": "醜",
-      "clashDescription": "(丁丑)牛",
+      "earthlyBranch": "卯",
+      "zodiac": "兔",
+      "naYin": "金箔金",
+      "clash": "酉",
+      "clashDescription": "(丁酉)雞",
       "sha": "西",
       "auspicious": [
         "求嗣",
-        "出行",
         "求財",
         "嫁娶",
         "安葬",
@@ -624,34 +528,37 @@
         "祭祀",
         "祈福",
         "齋醮",
-        "酬神"
+        "開光",
+        "赴任",
+        "出行"
       ],
       "deity": {
-        "name": "朱雀",
-        "type": "黑道",
-        "luck": "兇"
+        "name": "玉堂",
+        "type": "黃道",
+        "luck": "吉"
       }
     },
     {
-      "label": "甲申",
+      "label": "甲辰",
       "fullText": null,
-      "ganZhi": "甲申",
+      "ganZhi": "甲辰",
       "heavenlyStem": "甲",
-      "earthlyBranch": "申",
-      "zodiac": "猴",
-      "naYin": "泉中水",
-      "clash": "寅",
-      "clashDescription": "(戊寅)虎",
+      "earthlyBranch": "辰",
+      "zodiac": "龍",
+      "naYin": "覆燈火",
+      "clash": "戌",
+      "clashDescription": "(戊戌)狗",
       "sha": "南",
       "auspicious": [
-        "祭祀",
         "祈福",
-        "酬神",
+        "求嗣",
         "訂婚",
         "嫁娶",
         "求財",
-        "入宅",
-        "安葬"
+        "開市",
+        "交易",
+        "安床",
+        "祭祀"
       ],
       "inauspicious": [
         "赴任",
@@ -661,24 +568,27 @@
         "詞訟"
       ],
       "deity": {
-        "name": "金匱",
-        "type": "黃道",
-        "luck": "吉"
+        "name": "天牢",
+        "type": "黑道",
+        "luck": "兇"
       }
     },
     {
-      "label": "乙酉",
+      "label": "乙巳",
       "fullText": null,
-      "ganZhi": "乙酉",
+      "ganZhi": "乙巳",
       "heavenlyStem": "乙",
-      "earthlyBranch": "酉",
-      "zodiac": "雞",
-      "naYin": "泉中水",
-      "clash": "卯",
-      "clashDescription": "(己卯)兔",
+      "earthlyBranch": "巳",
+      "zodiac": "蛇",
+      "naYin": "覆燈火",
+      "clash": "亥",
+      "clashDescription": "(己亥)豬",
       "sha": "東",
       "auspicious": [
-        "無"
+        "求嗣",
+        "求財",
+        "嫁娶",
+        "安葬"
       ],
       "inauspicious": [
         "祭祀",
@@ -691,102 +601,228 @@
         "動土"
       ],
       "deity": {
-        "name": "天德",
-        "type": "黃道",
-        "luck": "吉"
-      }
-    },
-    {
-      "label": "丙戌",
-      "fullText": null,
-      "ganZhi": "丙戌",
-      "heavenlyStem": "丙",
-      "earthlyBranch": "戌",
-      "zodiac": "狗",
-      "naYin": "屋上土",
-      "clash": "辰",
-      "clashDescription": "(庚辰)龍",
-      "sha": "北",
-      "auspicious": [
-        "作灶",
-        "酬神",
-        "修造"
-      ],
-      "inauspicious": [
-        "祭祀",
-        "祈福",
-        "齋醮",
-        "開光",
-        "赴任",
-        "出行"
-      ],
-      "deity": {
-        "name": "白虎",
+        "name": "玄武",
         "type": "黑道",
         "luck": "兇"
       }
     },
     {
-      "label": "丁亥",
+      "label": "丙午",
       "fullText": null,
-      "ganZhi": "丁亥",
-      "heavenlyStem": "丁",
-      "earthlyBranch": "亥",
-      "zodiac": "豬",
-      "naYin": "屋上土",
-      "clash": "巳",
-      "clashDescription": "(辛巳)蛇",
-      "sha": "西",
+      "ganZhi": "丙午",
+      "heavenlyStem": "丙",
+      "earthlyBranch": "午",
+      "zodiac": "馬",
+      "naYin": "天河水",
+      "clash": "子",
+      "clashDescription": "(庚子)鼠",
+      "sha": "北",
       "auspicious": [
-        "嫁娶",
-        "修造",
-        "造廟",
-        "作灶",
-        "入宅",
-        "安葬"
+        "無"
       ],
       "inauspicious": [
-        "赴任",
-        "出行",
-        "祭祀",
-        "祈福",
-        "齋醮",
-        "開光"
+        "諸事不宜"
       ],
       "deity": {
-        "name": "玉堂",
+        "name": "司命",
         "type": "黃道",
         "luck": "吉"
       }
     },
     {
-      "label": "戊子",
+      "label": "丁未",
       "fullText": null,
-      "ganZhi": "戊子",
+      "ganZhi": "丁未",
+      "heavenlyStem": "丁",
+      "earthlyBranch": "未",
+      "zodiac": "羊",
+      "naYin": "天河水",
+      "clash": "醜",
+      "clashDescription": "(辛丑)牛",
+      "sha": "西",
+      "auspicious": [
+        "修造",
+        "入宅",
+        "安葬",
+        "求財",
+        "見貴",
+        "嫁娶",
+        "進人口",
+        "移徙"
+      ],
+      "inauspicious": [
+        "赴任",
+        "出行"
+      ],
+      "deity": {
+        "name": "勾陳",
+        "type": "黑道",
+        "luck": "兇"
+      }
+    },
+    {
+      "label": "戊申",
+      "fullText": null,
+      "ganZhi": "戊申",
       "heavenlyStem": "戊",
-      "earthlyBranch": "子",
-      "zodiac": "鼠",
-      "naYin": "霹靂火",
-      "clash": "午",
-      "clashDescription": "(壬午)馬",
+      "earthlyBranch": "申",
+      "zodiac": "猴",
+      "naYin": "大驛土",
+      "clash": "寅",
+      "clashDescription": "(壬寅)虎",
       "sha": "南",
       "auspicious": [
-        "祭祀",
-        "祈福",
-        "出行",
         "訂婚",
         "嫁娶",
-        "入宅",
+        "出行",
+        "求財",
+        "開市",
+        "交易",
+        "安床"
+      ],
+      "inauspicious": [
+        "祈福",
+        "求嗣"
+      ],
+      "deity": {
+        "name": "青龍",
+        "type": "黃道",
+        "luck": "吉"
+      }
+    },
+    {
+      "label": "己酉",
+      "fullText": null,
+      "ganZhi": "己酉",
+      "heavenlyStem": "己",
+      "earthlyBranch": "酉",
+      "zodiac": "雞",
+      "naYin": "大驛土",
+      "clash": "卯",
+      "clashDescription": "(癸卯)兔",
+      "sha": "東",
+      "auspicious": [
         "修造",
         "蓋屋",
-        "安葬",
-        "作灶"
+        "移徙",
+        "作灶",
+        "安床",
+        "入宅",
+        "開市",
+        "祈福",
+        "求嗣",
+        "訂婚",
+        "嫁娶",
+        "赴任",
+        "出行",
+        "求財"
       ],
       "inauspicious": [
         "無"
       ],
       "deity": {
-        "name": "白虎",
+        "name": "明堂",
+        "type": "黃道",
+        "luck": "吉"
+      }
+    },
+    {
+      "label": "庚戌",
+      "fullText": null,
+      "ganZhi": "庚戌",
+      "heavenlyStem": "庚",
+      "earthlyBranch": "戌",
+      "zodiac": "狗",
+      "naYin": "釵釧金",
+      "clash": "辰",
+      "clashDescription": "(甲辰)龍",
+      "sha": "北",
+      "auspicious": [
+        "見貴",
+        "求財",
+        "出行",
+        "嫁娶",
+        "進人口",
+        "移徙",
+        "安葬"
+      ],
+      "inauspicious": [
+        "修造",
+        "動土",
+        "赴任",
+        "詞訟"
+      ],
+      "deity": {
+        "name": "天刑",
+        "type": "黑道",
+        "luck": "兇"
+      }
+    },
+    {
+      "label": "辛亥",
+      "fullText": null,
+      "ganZhi": "辛亥",
+      "heavenlyStem": "辛",
+      "earthlyBranch": "亥",
+      "zodiac": "豬",
+      "naYin": "釵釧金",
+      "clash": "巳",
+      "clashDescription": "(乙巳)蛇",
+      "sha": "西",
+      "auspicious": [
+        "赴任",
+        "出行",
+        "求財",
+        "見貴",
+        "訂婚",
+        "嫁娶",
+        "入宅",
+        "開市",
+        "安葬"
+      ],
+      "inauspicious": [
+        "祭祀",
+        "祈福",
+        "齋醮",
+        "酬神"
+      ],
+      "deity": {
+        "name": "朱雀",
+        "type": "黑道",
+        "luck": "兇"
+      }
+    },
+    {
+      "label": "壬子",
+      "fullText": null,
+      "ganZhi": "壬子",
+      "heavenlyStem": "壬",
+      "earthlyBranch": "子",
+      "zodiac": "鼠",
+      "naYin": "桑柘木",
+      "clash": "午",
+      "clashDescription": "(丙午)馬",
+      "sha": "南",
+      "auspicious": [
+        "赴任",
+        "出行",
+        "求財",
+        "見貴",
+        "訂婚",
+        "嫁娶",
+        "入宅",
+        "開市",
+        "安葬",
+        "求嗣"
+      ],
+      "inauspicious": [
+        "祭祀",
+        "祈福",
+        "齋醮",
+        "酬神"
+      ],
+      "deity": {
+        "name": "天刑",
         "type": "黑道",
         "luck": "兇"
       }
